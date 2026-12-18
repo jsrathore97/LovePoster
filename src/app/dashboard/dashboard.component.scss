@@ -816,3 +816,95 @@ footer strong {
   }
 
 }
+
+
+
+.dedication-section {
+  padding: 65px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.dedication-card {
+  position: relative;
+  width: 100%;
+  max-width: 850px;
+  padding: 55px 40px;
+  text-align: center;
+  border-radius: 24px;
+  background: linear-gradient(
+    135deg,
+    #fff0f5,
+    #fff8fb,
+    #fce7f3
+  );
+  border: 1px solid #f8c9dc;
+  box-shadow: 0 15px 45px rgba(214, 91, 131, 0.12);
+}
+
+.dedication-label {
+  color: #c34d7b;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.dedication-heart {
+  font-size: 35px;
+  color: #e66b96;
+  margin: 22px 0;
+  animation: heartbeat 1.5s infinite;
+}
+
+.dedication-card h2 {
+  max-width: 700px;
+  margin: auto;
+  color: #573447;
+  font-family: Georgia, serif;
+  font-size: 27px;
+  line-height: 1.65;
+  font-weight: 500;
+  font-style: italic;
+}
+
+.dedication-card h2 span {
+  display: inline-block;
+  color: #d34f83;
+  font-size: 36px;
+  font-weight: 700;
+}
+
+.dedication-divider {
+  margin: 25px 0 15px;
+  color: #d34f83;
+  font-size: 22px;
+}
+
+.dedication-card p {
+  color: #96677d;
+  font-size: 14px;
+  font-style: italic;
+}
+
+@keyframes heartbeat {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+}
+
+@media (max-width: 600px) {
+  .dedication-section {
+    padding: 40px 15px;
+  }
+
+  .dedication-card {
+    padding: 40px 20px;
+  }
+
+  .dedication-card h2 {
+    font-size: 21px;
+  }
+
+  .dedication-card h2 span {
+    font-size: 30px;
+  }
+}
